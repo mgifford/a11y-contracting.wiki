@@ -6,3 +6,4 @@ Welcome to the a11y-contracting wiki!
 * [Temple University: A guide to accessible purchasing](https://accessibility.temple.edu/guide-accessible-purchasing)
 * [University of Washington: Procuring Accessible IT](http://www.washington.edu/accessibility/procurement/)
 * [The Ohio State University: Web Accessibility Policy & Standards](https://www.osu.edu/resources/web/accessibility)
+* [Policy Driven Adoption for Accessibility (PDAA) FAQ](http://mn.gov/mnit/programs/accessibility/pdaa-faq-government-agencies.jsp)
