@@ -3,3 +3,6 @@ Welcome to the a11y-contracting wiki!
 ## Links
 
 * [Article by Kara Zirkle](https://www.linkedin.com/pulse/developing-accessibility-procurement-process-kara-zirkle?trk=v-feed&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BFUT%2Bm5%2FWCOqm2UbUiakh9w%3D%3D)
+* [Temple University: A guide to accessible purchasing](https://accessibility.temple.edu/guide-accessible-purchasing)
+* [University of Washington: Procuring Accessible IT](http://www.washington.edu/accessibility/procurement/)
+* [The Ohio State University: Web Accessibility Policy & Standards](https://www.osu.edu/resources/web/accessibility)
