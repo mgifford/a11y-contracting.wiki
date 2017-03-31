@@ -10,3 +10,4 @@ Welcome to the a11y-contracting wiki!
 * [DoJ: Increased Coordination in Procurement](https://www.justice.gov/crt/increased-coordination) - Sounds very promising, but very out of date.
 * [The City University of New York: Accessible IT Procurement](http://www2.cuny.edu/accessibility/procurement/)
 * [Why a Third Party Should Prepare Your VPAT/GPAT ](http://www.karlgroves.com/2011/07/07/why-a-third-party-should-prepare-your-vpatgpat/)
+* [ITIC: VPAT 2.0 Beta](https://www.itic.org/policy/accessibility/)
