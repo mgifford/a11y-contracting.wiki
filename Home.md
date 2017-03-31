@@ -8,3 +8,4 @@ Welcome to the a11y-contracting wiki!
 * [The Ohio State University: Web Accessibility Policy & Standards](https://www.osu.edu/resources/web/accessibility)
 * [Policy Driven Adoption for Accessibility (PDAA) FAQ](http://mn.gov/mnit/programs/accessibility/pdaa-faq-government-agencies.jsp)
 * [DoJ: Increased Coordination in Procurement](https://www.justice.gov/crt/increased-coordination) - Sounds very promising, but very out of date.
+* [The City University of New York: Accessible IT Procurement](http://www2.cuny.edu/accessibility/procurement/)
