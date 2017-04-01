@@ -12,3 +12,4 @@ Welcome to the a11y-contracting wiki!
 * [Why a Third Party Should Prepare Your VPAT/GPAT ](http://www.karlgroves.com/2011/07/07/why-a-third-party-should-prepare-your-vpatgpat/)
 * [ITIC: VPAT 2.0 Beta](https://www.itic.org/policy/accessibility/)
 * [Vendor Guide to Web Accessibility for Higher Education Customers](https://docs.google.com/document/d/1aIWdP6HLPEkCB_PqJuft8-8D-ODIKByh2lXG0ZfTVOc)
+* [Minnesota: Policy Driven Adoption for Accessibility (PDAA)](http://mn.gov/mnit/programs/accessibility/it-procurement.jsp)
