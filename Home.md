@@ -14,3 +14,4 @@ Welcome to the a11y-contracting wiki!
 * [Vendor Guide to Web Accessibility for Higher Education Customers](https://docs.google.com/document/d/1aIWdP6HLPEkCB_PqJuft8-8D-ODIKByh2lXG0ZfTVOc)
 * [Minnesota: Policy Driven Adoption for Accessibility (PDAA)](http://mn.gov/mnit/programs/accessibility/it-procurement.jsp)
 * [iCITA: Accessibility Statements for RFPs and Contracts](http://purchasing.cita.illinois.edu/statement.php)
+* [Let the Buyer be Aware: The Importance of Procurement in Accessibility Policy](http://www.ncdae.org/resources/articles/procurement.php)
